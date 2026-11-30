@@ -73,7 +73,7 @@ This project examines travel behaviour and active transport patterns across Grea
 Working as a transport analyst, I analysed travel survey data and developed origin–destination visualisations to investigate travel patterns across Greater Brisbane. 
 The analysis supported the interpretation and communication of spatial travel-demand patterns and contributed to research outputs from the project for iMOVE with Department of Transport and Main Roads, Queensland.
 
-![Publication](https://imoveaustralia.com/project/project-outcomes/active-transport-and-travel-demand-in-brisbane/)
+[Publication](https://imoveaustralia.com/project/project-outcomes/active-transport-and-travel-demand-in-brisbane/)
 
 **Key areas:** Active transport · Travel demand · Travel surveys · Origin–destination analysis · Data visualisation · Brisbane
 
